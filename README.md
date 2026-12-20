@@ -1,4 +1,6 @@
-# Hacker News Reader
+# Curious — a reader for Hacker News
+
+> Unofficial reader. Not affiliated with Y Combinator or Hacker News.
 
 [Open the app](https://investmentiq.github.io/hacker-news-reader/)
 
